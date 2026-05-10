@@ -1,0 +1,309 @@
+body {
+  font-family: cursive;
+  color: whitesmoke;
+  background-image: url("image/bgimg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+  align-items: center;
+  padding: 20px 40px;
+  margin-top: 0%;
+}
+.logo img {
+  width: 100px;
+  height: 100px;
+  background: transparent;
+}
+.navBtn {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: flex-end;
+  margin-right: 50px;
+  font-size: large;
+}
+.navBtn a {
+  text-decoration: none;
+  justify-content: space-between;
+  padding: 5px;
+  border-radius: 5px;
+  color: white;
+  size: 10px;
+  background-color: rgb(85, 4, 4);
+}
+.navBtn a:hover {
+  background-color: chocolate;
+}
+.container {
+  text-align: center;
+  margin-right: 50px;
+  margin-left: 60%;
+  background-color: rgb(68, 30, 2);
+  border-radius: 150px;
+  border-style: hidden;
+  padding: 20px;
+}
+#OBtn {
+  font-family: cursive;
+  border-radius: 20px;
+  border-style: solid;
+  padding: 10px;
+  background-color: brown;
+  border-color: rgb(63, 3, 3);
+}
+#OBtn:hover {
+  background-color: chocolate;
+}
+.aboutbody {
+  font-family: cursive;
+  color: whitesmoke;
+  background-image: url("image/aboutimg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 40px;
+  text-align: center;
+  margin-top: 10px;
+}
+#p {
+  text-align: left;
+}
+#li {
+  list-style: none;
+  text-align: left;
+}
+#h3 {
+  text-align: left;
+}
+#sign {
+  text-align: left;
+}
+#li2 {
+  list-style: none;
+  text-align: left;
+}
+.abtbtm {
+  display: inline-flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 200px;
+}
+.navbar1 {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: left;
+  align-items: center;
+  padding: 20px 20px;
+  margin-top: 30px;
+  gap: 600px;
+}
+.menubody {
+  font-family: cursive;
+  color: whitesmoke;
+  background-image: url("image/menuimg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 50px;
+  text-align: center;
+  margin-top: 10px;
+}
+.FBtn {
+  align-items: center;
+  gap: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.Btn {
+  font-family: cursive;
+  color: whitesmoke;
+  background-color: rgb(85, 4, 4);
+  border: none;
+  padding: 5px;
+  border-radius: 10px;
+}
+.Btn:hover {
+  background-color: orange;
+}
+.SignCoffee h2,
+.HotCoffee h2,
+.ColdCoffee h2,
+.Chocolate h2 {
+  color: whitesmoke;
+  text-align: left;
+}
+.coffee-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.coffee-box {
+  width: 220px;
+  border-radius: 15px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+  padding: 15px;
+  background-color: rgb(85, 4, 4);
+}
+.MenuContainer {
+  display: flex;
+  flex-direction: column;
+}
+.HotCoffee,
+.ColdCoffee,
+.Chocolate,
+.SignCoffee {
+  display: grid;
+  margin-top: 40px;
+  width: 100%;
+}
+.coffee-box:hover {
+  background-color: orange;
+}
+.ph1 {
+  border-radius: 150px;
+  background-color: rgb(85, 4, 4);
+  width: 550px;
+  height: auto;
+  margin-left: 350px;
+  align-items: center;
+  padding: 0.5px;
+}
+.gallerybody {
+  font-family: cursive;
+  background-image: url("image/bggallery.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.gp {
+  text-align: center;
+  color: rgb(85, 4, 4);
+  font-size: 20px;
+  margin: -20px;
+  margin-bottom: 10px;
+}
+.gallerycontainer {
+  display: flex;
+  flex-direction: column;
+}
+.gallerycontainer img {
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+  margin-left: 5px;
+}
+.drinkcont h2,
+.custmoments h2,
+.behind h2,
+.interior h2 {
+  text-align: center;
+  color: rgb(85, 4, 4);
+}
+.gp p {
+  margin-top: -10px;
+  margin-bottom: 50px;
+}
+hr {
+  width: 80%;
+  height: 3px;
+  background-color: rgb(85, 4, 4);
+  border: none;
+  margin-top: 30px;
+}
+.contactbody {
+  font-family: cursive;
+  background-image: url("image/contactbg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.contactcontainer {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  gap: 30px;
+}
+.addresscontainer {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.cont-box {
+  width: 200px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  padding: 5px;
+  margin: 10px;
+  margin-left: 60px;
+  margin-top: 50px;
+  margin-bottom: 300px;
+  background-color: rgb(85, 4, 4);
+}
+.cont-box:hover {
+  background-color: orangered;
+}
+footer {
+  background-color: #52230c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+footer a {
+  color: #f5c16c;
+  text-decoration: none;
+  margin: 0 10px;
+}
+footer a:hover {
+  color: white;
+}
+.orderbody{
+  font-family: cursive;
+  background-image: url("image/bgorder.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.ohp{
+  text-align: left;
+  color:#db713c;
+  font-size: 20px;
+  margin-left: 50px;
+}
+form{
+  display: flex;
+  flex-direction: row;
+  margin: 50px;
+  font-size: 20px;
+}
+input{
+  padding: 10px;
+  width: 100%;
+}
+select{
+  padding: 10px;
+  width: 110%;
+}
+.Pbtn{
+  background-color: rgb(180, 90, 5);
+  border-radius: 10px;
+  padding: 10px;
+  margin-left: 100px;
+  margin-top: 40px;
+  border: solid brown;
+  color: white;
+}
+.Pbtn:hover{
+  background-color: rgb(85, 4, 4);
+}
+input:focus{
+  border: solid;
+}

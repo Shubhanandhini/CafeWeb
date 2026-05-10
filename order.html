@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="orderbody">
+    <nav class="navbar1">
+      <div class="navBtn">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="logo">
+        <img src="image/coffeelogo.png" alt="Coffee" />
+      </div>
+    </nav>
+    <div class="ohp">
+        <b><h1>Order Now</h1></b>
+    </div>
+    <form>
+      <table>
+        <tr>
+          <td><label>Name   </label></td>
+        <td><input type="text" id="name" placeholder="Enter Your Name"></td>
+        </tr>
+        <tr>
+        <div class="order-section">
+  <td><label>Select Your Coffee   </label></td>
+<td>
+  <select id="coffeeSelect" onchange="showPrice()">
+    <option value="">-- Choose Coffee --</option>
+
+    <!-- Signature Coffee -->
+    <optgroup label="Signature Coffee">
+      <option value="199">Caramel Cold Coffee - ₹199</option>
+      <option value="179">Choco Espresso - ₹179</option>
+      <option value="149">Classic Cappuccino - ₹149</option>
+      <option value="229">Honey Cinnamon Brew - ₹229</option>
+      <option value="239">Velvet Caramel Latte - ₹239</option>
+      <option value="249">Coconut Cream Coffee - ₹249</option>
+    </optgroup>
+
+    <!-- Hot Coffee -->
+    <optgroup label="Hot Coffee">
+      <option value="149">Classic Cappuccino - ₹149</option>
+      <option value="129">Espresso Shot - ₹129</option>
+      <option value="179">Choco Espresso - ₹179</option>
+      <option value="169">Hot Latte - ₹169</option>
+      <option value="199">Caramel Macchiato - ₹199</option>
+      <option value="189">Mocha Coffee - ₹189</option>
+    </optgroup>
+
+    <!-- Cold Coffee -->
+    <optgroup label="Cold Coffee">
+      <option value="189">Oreo Cold Coffee - ₹189</option>
+      <option value="209">Caramel Frappe - ₹209</option>
+      <option value="199">Iced Mocha - ₹199</option>
+      <option value="219">Irish Cream Cold Coffee - ₹219</option>
+      <option value="179">Coffee Milkshake - ₹179</option>
+      <option value="199">Butterscotch Cold Brew - ₹199</option>
+    </optgroup>
+
+    <!-- Chocolate -->
+    <optgroup label="Chocolate">
+      <option value="199">Chocolate Mocha - ₹199</option>
+      <option value="219">Dark Chocolate Latte - ₹219</option>
+      <option value="199">Oreo Chocolate Shake - ₹199</option>
+      <option value="219">Belgian Choco Coffee - ₹219</option>
+      <option value="179">Brownie Chocolate Coffee - ₹179</option>
+      <option value="199">White Choco Latte - ₹199</option>
+    </optgroup>
+  </select></td>
+  </tr>
+  <tr>
+    <td> <label>Quantity    </label></td>
+    <td><input type="number" id="qty"></td>
+  </tr>
+  <tr>
+    <td><button type="button" onclick="generateBill()" class="Pbtn">Place Order</button></td>
+  </tr>
+  </table>
+  
+    </form>
+    <script src="script.js"></script>
+  </body>
+</html>
